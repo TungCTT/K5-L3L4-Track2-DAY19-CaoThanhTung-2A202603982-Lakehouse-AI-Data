@@ -6,7 +6,7 @@
 - **MSSV:** 2A202603982
 - **Lớp:** K5 - L3/L4 - Track 2
 - **Repo bài nộp:** https://github.com/TungCTT/K5-L3L4-Track2-DAY19-CaoThanhTung-2A202603982-Lakehouse-AI-Data
-- **Commit được nộp:** `928a42e`
+- **Commit được nộp:** `5da61e96d9edc9e9273fff6dca2577b9bbc017c5`
 - **Python, hệ điều hành và phiên bản dependency thực tế:** `Windows-11-10.0.26200-SP0`, `Python 3.14.2`, `numpy 2.4.6`, `pytest 9.0.3`
 
 ## 2. Tóm tắt cách làm
